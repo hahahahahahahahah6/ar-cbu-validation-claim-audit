@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ar-cbu-validation-claim-audit"
+version = "0.1.0"
+description = "Audit Argentina CBU documentation against Python source evidence"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+ar-cbu-validation-claim-audit = "ar_cbu_validation_claim_audit.audit:main"
+
+[project.urls]
+Homepage = "https://github.com/hahahahahahahahah6/ar-cbu-validation-claim-audit"
+
+[tool.setuptools.packages.find]
+where = ["src"]
